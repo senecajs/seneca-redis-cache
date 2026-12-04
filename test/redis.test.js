@@ -2,7 +2,7 @@
 'use strict'
 
 const { describe, it: node_it, after } = require('node:test')
-const assert = require('node:assert')
+const assert = require('node:assert/strict')
 
 const PluginValidator = require('seneca-plugin-validator')
 const Plugin = require('..')

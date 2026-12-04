@@ -25,6 +25,10 @@
   `CHANGES.md` is published.
 * Documentation: the Seneca 3, Node 22 and `4.0.0-rc5` notes are removed,
   and install lines name `seneca@^4`.
+* The tests use the strict assertion mode, `node:assert/strict`, instead
+  of the loose `node:assert`. The 15 tests are the same, with the same
+  expected values. The repository has an `.nvmrc` that selects Node.js
+  24.
 
 ## 2.1.0
 
