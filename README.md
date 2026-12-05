@@ -84,7 +84,9 @@ Details: [Messages](docs/reference/messages.md) and [Errors](docs/reference/erro
 
 The [Senecajs org](https://github.com/senecajs/) encourages open participation.
 
-To run the tests (Node.js 24 or later):
+The tests use the Node.js test runner (`node:test`) with
+`node:assert/strict`. To run them (Node.js 24 or later, `.nvmrc` selects
+24):
 
 ```
 npm install
